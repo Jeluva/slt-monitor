@@ -1,0 +1,10 @@
+tabla,estado,latencia_seg,registros_pendientes,ultimo_cambio
+MARA,Replicating,4,0,2026-12-14T09:58:12
+MARC,Replicating,12,35,2026-12-14T09:58:05
+VBAK,Replicating,95,1200,2026-12-14T09:57:40
+VBAP,Replicating,310,18500,2026-12-14T09:55:02
+BSEG,Error,0,240000,2026-12-14T07:12:44
+KNA1,Replicating,7,2,2026-12-14T09:58:10
+LFA1,Stopped,0,0,2026-12-13T22:00:01
+EKKO,Initial Load,0,980000,2026-12-14T09:30:00
+EKPO,Replicating,640,52000,2026-12-14T09:41:19
